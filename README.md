@@ -9,7 +9,7 @@ The application uses JWT-based authentication and a RESTful backend architecture
 | Component | Deployment |
 |---|---|
 | Frontend | [Money Manager – Vercel](https://money-manager-frontend-two.vercel.app) |
-| Backend API | [Money Manager – Render](https://money-manager-backend-g372.onrender.com) |
+| Backend API | [Money Manager – Render](https://money-manager-backend-g372.onrender.com/api/v1.0/health) |
 | Backend Repository | [GitHub Repository](https://github.com/adityakrishnan123/money-manager-backend) |
 
 ## ✨ Features
